@@ -458,6 +458,29 @@ footer p {
     border-radius: 50%;
     text-decoration: none;
 }
+
+/* ================ CLICKMARKET ================ */
+
+.clickmarket {
+    background: #131921;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    min-height: 180px;
+}
+
+.clickmarket i {
+    color: #ff9900;
+    font-size: 40px;
+}
+
+.clickmarket span {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
 /*=========================================RESPONSIVE TABLET=========================================*/
 
 @media(max-width:992px) {
